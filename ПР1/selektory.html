@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSS-селекторы — задание 2</title>
+  <style>
+    body { max-width: 900px; margin: 32px auto; padding: 0 20px; color: #222; font: 17px/1.6 Arial, sans-serif; }
+    h1 { line-height: 1.25; }
+    ol { padding-left: 28px; }
+    li { margin: 0 0 16px; }
+    code { padding: 2px 6px; border-radius: 4px; background: #f1f3f5; font: 15px Consolas, monospace; }
+  </style>
+</head>
+<body>
+  <h1>Задание 2. CSS-селекторы</h1>
+  <p>Для каждого селектора указано, какой элемент или группу элементов он выбирает.</p>
+  <ol>
+    <li><code>*</code> — все элементы на странице.</li>
+    <li><code>#container</code> — элемент с идентификатором <code>container</code>.</li>
+    <li><code>.error</code> — все элементы с классом <code>error</code>.</li>
+    <li><code>li a</code> — все ссылки <code>&lt;a&gt;</code>, находящиеся внутри элементов списка <code>&lt;li&gt;</code> на любом уровне вложенности.</li>
+    <li><code>a</code> — все ссылки; <code>ul</code> — все неупорядоченные списки.</li>
+    <li><code>ul + p</code> — абзац <code>&lt;p&gt;</code>, который непосредственно следует за <code>&lt;ul&gt;</code> и имеет с ним общего родителя.</li>
+    <li><code>div#container &gt; ul</code> — списки <code>&lt;ul&gt;</code>, являющиеся непосредственными дочерними элементами <code>&lt;div id="container"&gt;</code>.</li>
+    <li><code>a[title]</code> — ссылки, у которых есть атрибут <code>title</code>, независимо от его значения.</li>
+    <li><code>a[href="https://dzen.ru/itdoctor"]</code> — ссылки со значением <code>href</code>, точно равным указанному адресу.</li>
+    <li><code>a[href*="dzen"]</code> — ссылки, значение <code>href</code> которых содержит подстроку <code>dzen</code>.</li>
+    <li><code>a[href^="http"]</code> — ссылки, значение <code>href</code> которых начинается с <code>http</code>.</li>
+    <li><code>a[href$=".jpg"]</code> — ссылки, значение <code>href</code> которых заканчивается на <code>.jpg</code>.</li>
+    <li><code>a[data-filetype="image"]</code> — ссылки, у которых атрибут <code>data-filetype</code> точно равен <code>image</code>.</li>
+    <li><code>input[type=radio]:checked</code> — отмеченные радиокнопки <code>&lt;input type="radio"&gt;</code>.</li>
+    <li><code>a:hover</code> — ссылки, на которые в данный момент наведён указатель мыши.</li>
+    <li><code>div:not(#container)</code> — все элементы <code>&lt;div&gt;</code>, кроме тех, у которых <code>id="container"</code>.</li>
+    <li><code>li:nth-child(3)</code> — элементы <code>&lt;li&gt;</code>, являющиеся третьими дочерними элементами своего родителя.</li>
+    <li><code>li:nth-last-child(2)</code> — элементы <code>&lt;li&gt;</code>, являющиеся предпоследними дочерними элементами своего родителя.</li>
+    <li><code>ul li:first-child</code> — элементы <code>&lt;li&gt;</code>, являющиеся первыми дочерними элементами своего родителя внутри <code>&lt;ul&gt;</code>.</li>
+    <li><code>ul &gt; li:last-child</code> — элементы <code>&lt;li&gt;</code>, являющиеся последними дочерними элементами и непосредственными детьми <code>&lt;ul&gt;</code>.</li>
+  </ol>
+</body>
+</html>
