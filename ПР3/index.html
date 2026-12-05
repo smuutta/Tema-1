@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Практическая работа 3</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    header {
+      display: grid;
+      grid-template-columns: 128px 1fr 128px;
+      grid-template-rows: 65px 40px;
+      gap: 18px 30px;
+      width: 96%;
+      margin: 20px auto;
+      padding: 31px 48px;
+      background-color: #addfe4;
+    }
+
+    .logo {
+      grid-column: 1;
+      grid-row: 1;
+      background-color: #38b276;
+    }
+
+    .search {
+      display: grid;
+      grid-template-columns: 1fr 96px;
+      grid-column: 2;
+      grid-row: 1;
+    }
+
+    .search__input {
+      min-width: 0;
+      padding: 0 20px;
+      border: none;
+      font-size: 20px;
+    }
+
+    .search__button {
+      border: none;
+      background-color: #d87093;
+      font-size: 20px;
+    }
+
+    .options {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+      grid-column: 2;
+      grid-row: 2;
+    }
+
+    .opions__button {
+      border: none;
+      color: white;
+      background-color: #4b83ad;
+      font-size: 18px;
+    }
+
+    .login {
+      grid-column: 3;
+      grid-row: 1;
+      background-color: #38b276;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo"></div>
+    <form class="search">
+      <input class="search__input" type="text" placeholder="Поиск">
+      <button class="search__button" type="submit">Найти</button>
+    </form>
+    <div class="options">
+      <button class="opions__button">1</button>
+      <button class="opions__button">2</button>
+      <button class="opions__button">3</button>
+      <button class="opions__button">4</button>
+    </div>
+    <div class="login"></div>
+  </header>
+</body>
+</html>
