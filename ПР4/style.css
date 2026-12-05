@@ -1,0 +1,26 @@
+* {
+  box-sizing: border-box;
+}
+body { margin: 0; font-family: Arial, sans-serif; color: #222; }
+.hero { min-height: 470px; padding: 90px 11%; color: white; background: #4798df; }
+.hero-content { max-width: 720px; }
+.hero h1 { margin: 0 0 24px; font-size: 52px; }
+.hero p { margin-bottom: 38px; line-height: 1.6; }
+.hero-button { display: inline-block; padding: 18px 34px; color: #222; background: white; text-decoration: none; }
+.section { padding: 70px 20px 35px; text-align: center; }
+.section h2 { margin: 0 0 22px; font-size: 18px; letter-spacing: 4px; text-transform: uppercase; }
+.section-text { color: #9aa3b1; line-height: 1.5; }
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; max-width: 850px; margin: 80px auto 0; }
+.service-card i { margin-bottom: 18px; color: #4798df; font-size: 34px; }
+.service-card p { color: #8792a3; }
+.team { padding-top: 85px; padding-bottom: 90px; }
+.member-card { display: flex; align-items: center; gap: 12px; padding: 16px; text-align: left; background: white; box-shadow: 0 4px 24px #eee; }
+.member-card img { width: 38px; height: 38px; border-radius: 50%; object-fit: cover; }
+.member-card strong { font-size: 14px; }
+.member-card p { margin: 5px 0 0; color: #9aa3b1; font-size: 12px; font-style: italic; }
+@media (max-width: 700px) {
+  .hero { min-height: 0; padding: 65px 24px; }
+  .hero h1 { font-size: 38px; }
+  .cards { grid-template-columns: 1fr; gap: 24px; max-width: 380px; margin-top: 48px; }
+  .section-text br { display: none; }
+}
