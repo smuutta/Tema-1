@@ -1,69 +1,97 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Digital Marketing Agency</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body>
   <section class="hero">
     <div class="hero-content">
-      <h1>Digital Marketing Agency</h1>
-      <p>Award winning digital marketing agency in Singapore.<br>
+      <h1 class="scroll-animate" data-animation="animate__fadeInDown">Digital Marketing Agency</h1>
+      <p class="scroll-animate" data-animation="animate__fadeIn">Award winning digital marketing agency in Singapore.<br>
         A home-grown company since 2018.</p>
-      <a class="hero-button" href="#services">Find out more</a>
+      <a class="hero-button scroll-animate" data-animation="animate__fadeInUp" href="#services">Find out more</a>
     </div>
   </section>
 
   <section class="section" id="services">
-    <h2>Our Services</h2>
-    <p class="section-text">Increase your insight and make the better experience<br>
+    <h2 class="scroll-animate" data-animation="animate__fadeInUp">Our Services</h2>
+    <p class="section-text scroll-animate" data-animation="animate__fadeIn">Increase your insight and make the better experience<br>
       with our valuable services.</p>
+
     <div class="cards">
       <div class="service-card">
-        <i class="fa-solid fa-magnifying-glass-chart"></i>
-        <p>Search Engine Optimization</p>
+        <i class="fa-solid fa-magnifying-glass-chart scroll-animate" data-animation="animate__zoomIn"></i>
+        <p class="scroll-animate" data-animation="animate__fadeInUp">Search Engine Optimization</p>
       </div>
       <div class="service-card">
-        <i class="fa-brands fa-instagram"></i>
-        <p>Social Media Optimization</p>
+        <i class="fa-brands fa-instagram scroll-animate" data-animation="animate__zoomIn"></i>
+        <p class="scroll-animate" data-animation="animate__fadeInUp">Social Media Optimization</p>
       </div>
       <div class="service-card">
-        <i class="fa-solid fa-pen"></i>
-        <p>UX Writer</p>
+        <i class="fa-solid fa-pen scroll-animate" data-animation="animate__zoomIn"></i>
+        <p class="scroll-animate" data-animation="animate__fadeInUp">UX Writer</p>
       </div>
     </div>
   </section>
 
   <section class="section team">
-    <h2>Our Talented Member</h2>
-    <p class="section-text">Increase your insight and make the better experience<br>
+    <h2 class="scroll-animate" data-animation="animate__fadeInUp">Our Talented Member</h2>
+    <p class="section-text scroll-animate" data-animation="animate__fadeIn">Increase your insight and make the better experience<br>
       with our valuable services.</p>
+
     <div class="cards">
       <div class="member-card">
-        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&h=100&fit=crop&crop=faces" alt="Sarah Gilbert">
+        <img class="scroll-animate" data-animation="animate__zoomIn" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&amp;h=100&amp;fit=crop&amp;crop=faces" alt="Sarah Gilbert">
         <div>
-          <strong>Sarah Gilbert</strong>
-          <p>CEO &amp; Founder DigiXine</p>
+          <strong class="scroll-animate" data-animation="animate__fadeInRight">Sarah Gilbert</strong>
+          <p class="scroll-animate" data-animation="animate__fadeIn">CEO &amp; Founder DigiXine</p>
         </div>
       </div>
       <div class="member-card">
-        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&h=100&fit=crop&crop=faces" alt="Stephen Joe">
+        <img class="scroll-animate" data-animation="animate__zoomIn" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&amp;h=100&amp;fit=crop&amp;crop=faces" alt="Stephen Joe">
         <div>
-          <strong>Stephen Joe</strong>
-          <p>Social Media Manager</p>
+          <strong class="scroll-animate" data-animation="animate__fadeInRight">Stephen Joe</strong>
+          <p class="scroll-animate" data-animation="animate__fadeIn">Social Media Manager</p>
         </div>
       </div>
       <div class="member-card">
-        <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=100&h=100&fit=crop&crop=faces" alt="Danie Rogue">
+        <img class="scroll-animate" data-animation="animate__zoomIn" src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=100&amp;h=100&amp;fit=crop&amp;crop=faces" alt="Danie Rogue">
         <div>
-          <strong>Danie Rogue</strong>
-          <p>Senior UX Writer</p>
+          <strong class="scroll-animate" data-animation="animate__fadeInRight">Danie Rogue</strong>
+          <p class="scroll-animate" data-animation="animate__fadeIn">Senior UX Writer</p>
         </div>
       </div>
     </div>
   </section>
+
+  <script>
+    const animatedElements = document.querySelectorAll(".scroll-animate");
+
+    if ("IntersectionObserver" in window) {
+      document.body.classList.add("scroll-effects");
+
+      const observer = new IntersectionObserver(function(entries, observer) {
+        entries.forEach(function(entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("animate__animated", entry.target.dataset.animation);
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.2 });
+
+      animatedElements.forEach(function(element) {
+        observer.observe(element);
+      });
+    } else {
+      animatedElements.forEach(function(element) {
+        element.classList.add("animate__animated", element.dataset.animation);
+      });
+    }
+  </script>
 </body>
 </html>
